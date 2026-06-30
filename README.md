@@ -1,0 +1,1 @@
+After an intensive session covering the fundamentals of HTML and Git, I am launching my first project to apply these core skills
